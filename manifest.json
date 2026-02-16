@@ -1,5 +1,21 @@
 {
-  "version": "2026-02-16.1",
-  "changedBarcodes": [],
-  "products": []
+  "version": "2026-02-16.2",
+  "changedBarcodes": ["8908000000001"],
+  "products": [
+    {
+      "barcode": "8908000000001",
+      "name": "Bingo Popped Chips (Indian Spice Mix)",
+      "brand": "ITC Bingo",
+      "sustainabilityScore": 41,
+      "categories": ["Packaged food", "Snack"],
+      "certifications": [],
+      "ingredients": ["Corn grits", "Spice mix", "Vegetable oil"],
+      "flags": ["Single-use plastic packaging", "Moderate processing"],
+      "dataSource": "delta_feed",
+      "dataSourceUrl": "https://vijay-sweaf.github.io/ecoscanly-data-feed/manifest.json",
+      "confidence": 0.7,
+      "lastUpdated": "2026-02-16T21:15:00Z",
+      "attribution": "EcoScanly delta dataset."
+    }
+  ]
 }
